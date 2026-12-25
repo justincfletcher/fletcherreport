@@ -1,4 +1,4 @@
-/* Fletcher Report — generated 2026-12-25T13:20:11.610Z
+/* Fletcher Report — generated 2026-12-25T22:36:47.999Z
  * DO NOT EDIT BY HAND. Written by scripts/export-datasets.mjs from Airtable.
  * 881 models across 6 brands.
  */
